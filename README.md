@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/ashwani8470/LeetCode/tree/master/0344-reverse-string) |
 | [1021-remove-outermost-parentheses](https://github.com/ashwani8470/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ashwani8470/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/ashwani8470/LeetCode/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [2409-count-days-spent-together](https://github.com/ashwani8470/LeetCode/tree/master/2409-count-days-spent-together) |
 | [3407-substring-matching-pattern](https://github.com/ashwani8470/LeetCode/tree/master/3407-substring-matching-pattern) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ashwani8470/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -167,17 +168,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/ashwani8470/LeetCode/tree/master/1021-remove-outermost-parentheses) |
+| [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/ashwani8470/LeetCode/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/ashwani8470/LeetCode/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/ashwani8470/LeetCode/tree/master/1021-remove-outermost-parentheses) |
+| [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/ashwani8470/LeetCode/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ashwani8470/LeetCode/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/ashwani8470/LeetCode/tree/master/0044-wildcard-matching) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ashwani8470/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/ashwani8470/LeetCode/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ashwani8470/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ashwani8470/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting

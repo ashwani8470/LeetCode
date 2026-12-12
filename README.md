@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/ashwani8470/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ashwani8470/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2409-count-days-spent-together](https://github.com/ashwani8470/LeetCode/tree/master/2409-count-days-spent-together) |
+| [3407-substring-matching-pattern](https://github.com/ashwani8470/LeetCode/tree/master/3407-substring-matching-pattern) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ashwani8470/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Dynamic Programming
 |  |
@@ -243,4 +244,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/ashwani8470/LeetCode/tree/master/0010-regular-expression-matching) |
 | [0044-wildcard-matching](https://github.com/ashwani8470/LeetCode/tree/master/0044-wildcard-matching) |
+## String Matching
+|  |
+| ------- |
+| [3407-substring-matching-pattern](https://github.com/ashwani8470/LeetCode/tree/master/3407-substring-matching-pattern) |
 <!---LeetCode Topics End-->
